@@ -26,7 +26,7 @@ export function WhatsAppButton({
     outline:
       "border border-emerald-400/40 bg-emerald-500/10 text-emerald-300 hover:bg-emerald-500/20",
     floating:
-      "fixed bottom-6 right-6 z-50 size-14 animate-[whatsappPulse_2.5s_ease-in-out_infinite] rounded-full bg-emerald-500 p-0 text-white shadow-2xl shadow-emerald-500/40 hover:scale-110 hover:bg-emerald-400",
+      "fixed bottom-6 right-6 z-50 size-20 animate-[whatsappPulse_2.5s_ease-in-out_infinite] rounded-full bg-emerald-500 p-0 text-white shadow-2xl shadow-emerald-500/40 hover:scale-110 hover:bg-emerald-400",
   };
 
   return (
